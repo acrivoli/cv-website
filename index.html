@@ -3,112 +3,399 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV Website</title>
+  <title>Alex J. Crivolio — Senior IAM Engineer</title>
+  <meta name="description" content="CV of Alex J. Crivolio — Senior IAM Engineer specializing in Privileged Access Management (PAM) and Idira Enterprise Password Vault (formerly CyberArk EPV).">
+  <meta property="og:title" content="Alex J. Crivolio — Senior IAM Engineer">
+  <meta property="og:description" content="Senior IAM Engineer with 17+ years in IT and security, specializing in Idira Enterprise Password Vault (formerly CyberArk EPV), PAM, Okta SSO, and BeyondTrust EPM.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <img src="headshot.jpeg" alt="Your Image">
-    <h1>Alex J. Crivolio</h1>
-    <p>Arlington, TX | <a href="linkedin.com/in/alex-crivolio-03137b62/">linkedin.com/in/alex-crivolio-03137b62/</a></p>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-identity">
+        <div class="monogram" aria-hidden="true">AC</div>
+        <div class="hero-text">
+          <h1>Alex J. Crivolio</h1>
+          <p class="hero-role">Senior IAM Engineer · Privileged Access Management (PAM)</p>
+          <p class="hero-specialty">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Predominantly working on <strong>Idira Enterprise Password Vault</strong> (formerly CyberArk EPV)
+          </p>
+        </div>
+      </div>
+
+      <div class="hero-meta">
+        <span class="meta-item">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Dallas-Fort Worth Metroplex, TX
+        </span>
+        <a class="meta-item meta-link" href="https://www.linkedin.com/in/alex-j-crivolio-03137b62/" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+          </svg>
+          linkedin.com/in/alex-j-crivolio-03137b62
+        </a>
+        <div class="hero-actions no-print">
+          <button type="button" class="btn-outline" id="theme-toggle" aria-label="Toggle color theme">
+            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+            <span class="theme-label">Theme</span>
+          </button>
+          <button type="button" class="btn-primary" onclick="window.print()">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"/>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+              <rect width="12" height="8" x="6" y="14"/>
+            </svg>
+            Print / PDF
+          </button>
+        </div>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <h2 id="summary">Summary</h2>
-    <p>A highly skilled, innovative information technology professional with 14+ years of expertise in a broad scope of technology domains and disciplines, successfully deploying high-quality system integrations. Dynamic and resourceful with effective communication and interpersonal strengths to build client and stakeholder relationships, lead cross-functional collaborations, and foster continuous process improvement. An Agile practitioner with strong technical acumen and a proactive approach to delivering resolution and support across the enterprise, providing robust and timely service delivery.</p>
+  <nav class="section-nav no-print" aria-label="CV sections">
+    <div class="container nav-inner">
+      <a href="#summary">Summary</a>
+      <a href="#highlights">Key Impact</a>
+      <a href="#competencies">Competencies</a>
+      <a href="#experience">Experience</a>
+      <a href="#technical-acumen">Technical Acumen</a>
+      <a href="#education">Education</a>
+    </div>
+  </nav>
 
-    <h2 id="core-competencies">Core Competencies</h2>
-    <ul class="core-competencies">
-      <li>Hardware & Software Configurations</li>
-      <li>Project Management</li>
-      <li>Agile Methodologies</li>
-      <li>Regulatory Compliance</li>
-      <li>Network & Remote Support</li>
-      <li>Problem Resolution</li>
-      <li>Stakeholder Relationship</li>
-      <li>Cyber Security</li>
-      <li>Active Directory & Machine Imaging</li>
-      <li>SLA Management</li>
-      <li>Web Development</li>
-      <li>Requirements Analysis</li>
-      <li>Technical Support</li>
-      <li>Team Training</li>
-      <li>Identity and Access Management</li>
-      <li>Privileged Access Management</li>
-    </ul>
+  <main id="main-content" class="container main-content">
+    <section id="summary" class="section">
+      <h2 class="section-title">Summary</h2>
+      <div class="card summary-card">
+        <p>
+          <strong>Senior IAM Engineer</strong> with <strong>17+ years of experience</strong> spanning Privileged Access Management (PAM), Identity &amp; Access Management (IAM), endpoint privilege security, enterprise infrastructure, and web development. Currently focused predominantly on <strong>Idira Enterprise Password Vault (formerly CyberArk EPV)</strong> — architecting, administering, automating, upgrading, and securing enterprise privileged access environments at scale.
+        </p>
+        <p>
+          Recognized by leaders and peers as a resourceful, dynamic engineer with hands-on expertise across CyberArk / Idira PAM, Okta SSO (OIDC / SAML 2.0), HashiCorp Vault, and BeyondTrust EPM. An Agile practitioner with a proven record of streamlining least-privilege policies, automating identity workflows via REST APIs and PowerShell, executing disaster recovery exercises, and maintaining strict regulatory compliance.
+        </p>
+      </div>
+    </section>
 
-    <h2 id="career-overview">Career Overview</h2>
-    <ul class="career-overview">
-      <li>Serve as a project lead in executing vulnerability assessments and management programs and maintaining a system of continuous remediation of gaps within compliance.</li>
-      <li>Maintain and update documents per compliance requirements related to policies and procedures and worked with various teams to ensure annual inspection of documents.</li>
-      <li>Responsible for analyzing change requests pending approval relating to any changes performed in the client-facing cloud environments.</li>
-      <li>Successfully freed up 20% of the user licenses for <span class="emphasized">CyberArk PAM</span> after leveraging postman API call's to build a report of all users in <span class="emphasized">CyberArk</span> and then purged users who had not accessed it in the last 90 days after reaching the license count maximum.</li>
-      <li>Updated all <span class="emphasized">CyberArk</span> components with success and created documentation to support future needs after identifying the expiration within 60 days and developing an action plan to update the components before expiration.</li>
-    </ul>
+    <section id="highlights" class="section">
+      <h2 class="section-title">Key Impact &amp; PAM Highlights</h2>
+      <div class="highlights-grid">
+        <article class="card highlight-card">
+          <div class="highlight-metric">20%</div>
+          <h3>PAM License Reclamation</h3>
+          <p>
+            Freed up 20% of <strong>CyberArk PAM</strong> user licenses after reaching license capacity by leveraging Postman REST API calls to audit all users and purge accounts inactive for 90+ days.
+          </p>
+        </article>
+        <article class="card highlight-card">
+          <div class="highlight-metric">800 → 6</div>
+          <h3>BeyondTrust EPM Policy Overhaul</h3>
+          <p>
+            Overhauled an underutilized <strong>BeyondTrust Privilege Management (EPM)</strong> deployment, aligning policies to best practices and consolidating 800+ redundant workstyles down to 6 while expanding least privilege across macOS.
+          </p>
+        </article>
+        <article class="card highlight-card">
+          <div class="highlight-metric">DR Exec</div>
+          <h3>CyberArk Disaster Recovery</h3>
+          <p>
+            Trained on short notice and leveraged the test environment to step in for an unavailable engineer on a <strong>CyberArk DR exercise</strong>, completing it successfully and identifying improvements for future DR testing.
+          </p>
+        </article>
+        <article class="card highlight-card">
+          <div class="highlight-metric">60-Day</div>
+          <h3>Proactive Component Upgrades</h3>
+          <p>
+            Identified expiring <strong>CyberArk / Idira</strong> components within a 60-day window, authored an actionable upgrade plan, updated all components ahead of expiration, and built runbook documentation for future lifecycles.
+          </p>
+        </article>
+      </div>
+    </section>
 
-    <h3 id="gm-financial">GM FINANCIAL, Arlington, TX</h3>
-    <h4>GLOBAL IAM ENGINEER II | 7/2021 – present</h4>
-    <ul>
-      <li>Serve as a project lead in executing vulnerability assessments and management programs and maintaining a system of continuous remediation of gaps within compliance.</li>
-      <li>Maintain and update documents per compliance requirements related to policies and procedures and worked with various teams to ensure annual inspection of documents.</li>
-      <li>Responsible for analyzing change requests pending approval relating to any changes performed in the client-facing cloud environments.</li>
-    </ul>
+    <section id="competencies" class="section">
+      <h2 class="section-title">Core Competencies</h2>
+      <ul class="pill-list">
+        <li class="pill pill-featured">Idira Enterprise Password Vault (CyberArk EPV)</li>
+        <li class="pill pill-featured">Privileged Access Management (PAM)</li>
+        <li class="pill pill-featured">Identity &amp; Access Management (IAM)</li>
+        <li class="pill pill-featured">Okta SSO · OIDC · SAML 2.0</li>
+        <li class="pill pill-featured">Least-Privilege &amp; Endpoint Security</li>
+        <li class="pill">Disaster Recovery &amp; Lifecycle Upgrades</li>
+        <li class="pill">REST API &amp; PowerShell Automation</li>
+        <li class="pill">Regulatory Compliance &amp; Change Governance</li>
+        <li class="pill">Active Directory &amp; Endpoint Management</li>
+        <li class="pill">Agile Methodologies</li>
+        <li class="pill">Project Management</li>
+        <li class="pill">SLA Management</li>
+        <li class="pill">Requirements Analysis</li>
+        <li class="pill">Problem Resolution</li>
+        <li class="pill">Web Development</li>
+        <li class="pill">Stakeholder Relationships &amp; Team Training</li>
+      </ul>
+    </section>
 
-    <h4>ENDPOINT PROTECTION ENGINEER II | 8/2018 – 7/2021</h4>
-    <ul>
-      <li>Responsible for performing technical analysis and deploying process improvement initiatives to optimize processes and procedures, best practices, and efficiencies.</li>
-      <li>Lead technology project initiatives to address IT inefficiencies and redundancies and institute best practices.</li>
-    </ul>
+    <section id="experience" class="section">
+      <h2 class="section-title">Professional Experience</h2>
+      <div class="timeline">
+        <article class="card company-card">
+          <div class="company-header">
+            <div>
+              <h3>Edward Jones</h3>
+              <p class="company-location">St. Louis, MO · Remote</p>
+            </div>
+            <span class="date-badge">Dec 2023 – Present</span>
+          </div>
+          <div class="role-item role-single">
+            <div class="role-header">
+              <h4>Senior IAM Engineer</h4>
+            </div>
+            <ul>
+              <li>Engineer, administer, and support enterprise Privileged Access Management infrastructure, predominantly focused on <strong>Idira Enterprise Password Vault (formerly CyberArk EPV)</strong>.</li>
+              <li>Drive operational reliability, privileged access patterns, platform lifecycle management, and cross-functional IAM security initiatives across the enterprise.</li>
+            </ul>
+          </div>
+        </article>
 
-    <h4>END USER COMPUTING ENGINEER | 7/2017 – 8/2018</h4>
-    <ul>
-      <li>Accountable for providing vital technical support, including conducting root cause analysis and troubleshooting on emergent technical incidents to maintain established SLAs.</li>
-      <li>Ensure zero missed service level agreement conditions and certify continuity of system services, providing technical expertise, assisting in software installations, repairs, and providing AirWatch support.</li>
-      <li>Deployed programs to ensure end-users were aware and complied with policies and procedures. Employed Active Directory to manage data storage for users, computers, printers, and services.</li>
-    </ul>
+        <article class="card company-card">
+          <div class="company-header">
+            <div>
+              <h3>GM Financial</h3>
+              <p class="company-location">Arlington, TX</p>
+            </div>
+            <span class="date-badge">Jul 2017 – Dec 2023</span>
+          </div>
 
-    <h3 id="southware-innovations">SouthWare Innovations, Opelika, AL</h3>
-    <h4>Web Developer | 5/2015 – 4/2017</h4>
-    <ul>
-      <li>Designed and developed innovative applications for multiple platforms, utilizing cutting-edge technologies, such as Phone Gap, Dexie, DHTMLX, RouteSavvy, and numerous programming applications in HTML, JavaScript, and CSS.</li>
-      <li>Identified, gathered, and refined specifications and requirements aligned with client technical needs.</li>
-    </ul>
+          <div class="role-group">
+            <div class="role-item">
+              <div class="role-header">
+                <h4>Global IAM Engineer II</h4>
+                <span class="role-date">Jul 2021 – Dec 2023</span>
+              </div>
+              <ul>
+                <li>Stepped in on short notice for a <strong>CyberArk disaster recovery exercise</strong>, leveraging the test environment to execute the DR exercise successfully and identify improvements for future DR testing.</li>
+                <li>Leveraged Postman REST API calls to build a full CyberArk user report and purge accounts inactive for 90+ days, freeing up <strong>20% of used CyberArk PAM licenses</strong> after hitting capacity.</li>
+                <li>Planned and executed upgrades across all expiring CyberArk components within a 60-day window and authored lifecycle documentation for future upgrades.</li>
+                <li>Supported enterprise IAM technologies including <strong>CyberArk PAM</strong>, <strong>Okta Administration / SSO (OIDC, SAML 2.0)</strong>, and <strong>HashiCorp Vault</strong>.</li>
+                <li>Served as project lead for vulnerability assessments and compliance remediation, maintained annual policy/procedure reviews, and evaluated pending change requests for client-facing cloud environments.</li>
+              </ul>
+            </div>
 
-    <h3 id="afni">AFNI, Opelika, AL</h3>
-    <h4>TECHNICAL SUPPORT SPECIALIST | 10/2014 – 1/2015</h4>
-    <ul>
-      <li>Directed all aspects of customer support, ensuring continuity of computer systems, for installs related to computer software and hardware products and peripherals.</li>
-      <li>Prepared monthly reports on all technical achievements and levels of customer satisfaction. Provided remote Cisco support.</li>
-      <li>Monitored and maintained desktop computers utilizing Symantec Ghost to image machines, in alignment with corporate and company standards.</li>
-      <li>Customized and repaired hardware, providing technical problem resolutions and utilized Active Directory to manage network storage data storage for users, computers, printers, and services.</li>
-    </ul>
+            <div class="role-item">
+              <div class="role-header">
+                <h4>Endpoint Protection Engineer II</h4>
+                <span class="role-date">Aug 2018 – Jul 2021</span>
+              </div>
+              <ul>
+                <li>Overhauled an underutilized and misconfigured <strong>BeyondTrust Privilege Management (EPM)</strong> system, aligning policies to best practices and reducing excessive/redundant workstyles from <strong>over 800 down to 6</strong>.</li>
+                <li>Implemented BeyondTrust Privilege Management across the <strong>macOS (Jamf)</strong> environment, deploying across all Mac endpoints to advance the organization toward a least-privilege model.</li>
+                <li>Administered endpoint security platforms including McAfee ePolicy Orchestrator (ePO) and Avecto Defendpoint while leading process improvement initiatives to eliminate IT inefficiencies and redundancies.</li>
+              </ul>
+            </div>
 
-    <h3 id="western-illinois-university">WESTERN ILLINOIS UNIVERSITY, Macomb, IL</h3>
-    <h4>NETWORK & DESKTOP SUPPORT SPECIALIST | 9/2009 – 5/2014</h4>
-    <ul>
-      <li>Conducted a comprehensive analysis and maintenance of networks to assess network usage, disk space availability, and ensure optimal server functionality.</li>
-      <li>Provided expertise in troubleshooting and resolving LAN and wireless issues for faculty, staff, and students consisting of between 6k and 10k machines.</li>
-      <li>Maintained and serviced computer systems, deploying Windows OS in place of existing network, utilizing Windows deployment services technology.</li>
-      <li>Provided exceptional client support, relaying complex technical information in an understandable format to technical and non-technical users.</li>
-    </ul>
+            <div class="role-item">
+              <div class="role-header">
+                <h4>End User Computing Engineer</h4>
+                <span class="role-date">Jul 2017 – Aug 2018</span>
+              </div>
+              <ul>
+                <li>Orchestrated continual technical support, root cause analysis, and incident resolution while maintaining <strong>zero missed SLA conditions</strong>.</li>
+                <li>Created and deployed software packages with <strong>SCCM (Microsoft Endpoint Configuration Manager)</strong> and automated daily operational tasks using <strong>PowerShell</strong>.</li>
+                <li>Administered <strong>VMware AirWatch</strong> user accounts and mobile device support, deployed policy compliance programs, and managed Active Directory for users, computers, printers, and services.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
 
-    <h2 id="education">Education</h2>
-    <p>Bachelor of Arts in General Studies with a Minor in Computer Science<br>
-    Western Illinois University, Macomb, IL</p>
+        <article class="card company-card">
+          <div class="company-header">
+            <div>
+              <h3>SouthWare Innovations</h3>
+              <p class="company-location">Opelika / Auburn, AL</p>
+            </div>
+            <span class="date-badge">May 2015 – Apr 2017</span>
+          </div>
+          <div class="role-item role-single">
+            <div class="role-header">
+              <h4>Web Developer</h4>
+            </div>
+            <ul>
+              <li>Designed and developed multi-platform applications using HTML5, JavaScript, CSS, PhoneGap, Dexie, DHTMLX, and RouteSavvy.</li>
+              <li>Formulated user interface layouts and delivered tested, maintainable code aligned with software development best practices.</li>
+              <li>Identified, gathered, and refined technical specifications and requirements aligned with client business objectives.</li>
+            </ul>
+          </div>
+        </article>
 
-    <h2 id="technical-acumen">Technical Acumen</h2>
-    <h3>Platforms:</h3>
-    <p>Linux; Android; iOS</p>
-    <h3>Certifications:</h3>
-    <p>Microsoft Certified: Azure Fundamentals, <span class="emphasized">CyberArk Trustee</span></p>
-    <h3>Programming:</h3>
-    <p>HTML, CSS, JS, COBOL, C++, Java, PowerShell, Bash, Python</p>
-    <h3>Software:</h3>
-    <p>MS Office; MS Outlook; Cisco Jabber; McAfee ePO; Service Now; Lan Sweeper; VMware; <span class="emphasized">CyberArk PAM</span>; <span class="emphasized">BeyondTrust (EPM)</span>; HashiCorp Vault</p>
+        <article class="card company-card">
+          <div class="company-header">
+            <div>
+              <h3>AFNI</h3>
+              <p class="company-location">Opelika, AL</p>
+            </div>
+            <span class="date-badge">Oct 2014 – Jan 2015</span>
+          </div>
+          <div class="role-item role-single">
+            <div class="role-header">
+              <h4>Technical Support Specialist</h4>
+            </div>
+            <ul>
+              <li>Directed customer technical support for software, hardware, and peripheral installations to maintain uninterrupted system operations.</li>
+              <li>Prepared monthly reports covering technical achievements and customer satisfaction metrics, and delivered remote Cisco support.</li>
+              <li>Monitored and imaged corporate desktop workstations using Symantec Ghost in alignment with company standards.</li>
+              <li>Repaired and customized hardware while utilizing Active Directory to manage network data storage for users, computers, printers, and services.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card company-card">
+          <div class="company-header">
+            <div>
+              <h3>Western Illinois University</h3>
+              <p class="company-location">Macomb, IL</p>
+            </div>
+            <span class="date-badge">Sep 2009 – May 2014</span>
+          </div>
+          <div class="role-item role-single">
+            <div class="role-header">
+              <h4>Network &amp; Desktop Support Specialist</h4>
+            </div>
+            <ul>
+              <li>Conducted comprehensive network analysis and maintenance to monitor usage, disk capacity, and optimal server availability.</li>
+              <li>Troubleshot and resolved LAN and wireless issues for faculty, staff, and students across an environment of 6,000–10,000 endpoints.</li>
+              <li>Serviced computer systems and deployed Windows OS images across the network using Windows Deployment Services (WDS).</li>
+              <li>Delivered clear, approachable technical support translating complex issues for both technical and non-technical users.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="technical-acumen" class="section">
+      <h2 class="section-title">Technical Acumen</h2>
+      <div class="skills-grid">
+        <div class="card skill-card">
+          <h3>PAM &amp; Identity Security</h3>
+          <ul class="tag-list">
+            <li class="tag tag-featured">Idira Enterprise Password Vault (CyberArk EPV)</li>
+            <li class="tag tag-featured">CyberArk PAM</li>
+            <li class="tag tag-featured">Okta Administration &amp; SSO</li>
+            <li class="tag tag-featured">OpenID Connect (OIDC) &amp; SAML 2.0</li>
+            <li class="tag tag-featured">BeyondTrust Privilege Management (EPM)</li>
+            <li class="tag">HashiCorp Vault</li>
+            <li class="tag">Active Directory</li>
+            <li class="tag">Microsoft Azure</li>
+            <li class="tag">McAfee ePO</li>
+          </ul>
+        </div>
+
+        <div class="card skill-card">
+          <h3>Licenses &amp; Certifications</h3>
+          <ul class="cert-list">
+            <li>
+              <div class="cert-row">
+                <span class="cert-name">CyberArk Certified Trustee</span>
+                <a class="cert-link no-print" href="https://training.cyberark.com/award/certification/5ce09caf-482c-3e7d-a41a-bbbdeac7f280" target="_blank" rel="noopener noreferrer">Verify ↗</a>
+              </div>
+              <span class="cert-issuer">CyberArk · Issued Oct 2020 · ID: 1269342</span>
+            </li>
+            <li>
+              <div class="cert-row">
+                <span class="cert-name">Microsoft Certified: Azure Fundamentals</span>
+                <a class="cert-link no-print" href="https://www.youracclaim.com/badges/4ee5e5d1-8187-4287-8877-861510c8bd41/linked_in_profile" target="_blank" rel="noopener noreferrer">Verify ↗</a>
+              </div>
+              <span class="cert-issuer">Microsoft</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card skill-card">
+          <h3>Programming &amp; Automation</h3>
+          <ul class="tag-list">
+            <li class="tag">PowerShell</li>
+            <li class="tag">Python</li>
+            <li class="tag">Bash / Unix Shell</li>
+            <li class="tag">Postman / REST APIs</li>
+            <li class="tag">JavaScript</li>
+            <li class="tag">HTML5 &amp; CSS</li>
+            <li class="tag">Java</li>
+            <li class="tag">C++</li>
+            <li class="tag">COBOL</li>
+          </ul>
+        </div>
+
+        <div class="card skill-card">
+          <h3>Platforms &amp; Enterprise Tools</h3>
+          <ul class="tag-list">
+            <li class="tag">Linux (Ubuntu)</li>
+            <li class="tag">Windows / Windows Server / WDS</li>
+            <li class="tag">macOS / Jamf</li>
+            <li class="tag">SCCM (Endpoint Configuration Manager)</li>
+            <li class="tag">VMware &amp; AirWatch</li>
+            <li class="tag">ServiceNow</li>
+            <li class="tag">Lansweeper</li>
+            <li class="tag">Android &amp; iOS</li>
+            <li class="tag">Cisco Jabber &amp; MS Office</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <h2 class="section-title">Education &amp; Honors</h2>
+      <div class="card education-card">
+        <div>
+          <h3>Bachelor of Arts in General Studies</h3>
+          <p class="edu-minor">Minor in Computer Science · Sigma Alpha Epsilon</p>
+          <p class="edu-honor">Honor: Leland Essay Winner — English Department (Apr 2009)</p>
+        </div>
+        <div class="edu-school">
+          <strong>Western Illinois University</strong>
+          <span>Macomb, IL</span>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    &copy; 2023 Alex J. Crivolio
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Alex J. Crivolio</span>
+      <a href="https://www.linkedin.com/in/alex-j-crivolio-03137b62/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+    </div>
   </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.getElementById('theme-toggle');
+      const stored = localStorage.getItem('cv-theme');
+      if (stored === 'dark' || stored === 'light') {
+        root.setAttribute('data-theme', stored);
+      }
+
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const current = root.getAttribute('data-theme') || (prefersDark ? 'dark' : 'light');
+          const next = current === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          localStorage.setItem('cv-theme', next);
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
